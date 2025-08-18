@@ -88,8 +88,10 @@ body {
 }
 
 .button-container {
-    width: 300px;
-    justify-content: center;
+    display: flex;          /* coloca os itens em linha */
+    justify-content: center; /* centraliza horizontalmente */
+    gap: 15px;              /* espaço entre os botões */
+    margin-top: 20px; 
 }
 
 /* Estilos de entrada de texto */
